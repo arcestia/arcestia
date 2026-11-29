@@ -4,6 +4,7 @@
 
 
 <!-- BLOG-POST-LIST:START -->
+- [Lab Notes #4: v4.1 Turns My Repo into a CMS](https://skiddle.id/posts/lab-notes-4/)
 - [Lab Notes #3: My Agents Work While I Sleep](https://skiddle.id/posts/lab-notes-3/)
 - [Lab Notes #2: The Whole Site Lives in My Repo Now](https://skiddle.id/posts/lab-notes-2/)
 - [Lab Notes #1: Where Am I in This Series?](https://skiddle.id/posts/lab-notes-1/)
