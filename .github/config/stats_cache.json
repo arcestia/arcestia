@@ -1,7 +1,7 @@
 {
-  "last_updated_at": 1797133869.9909217,
+  "last_updated_at": 1797250540.221832,
   "stats": {
-    "github": 65,
+    "github": 63,
     "sponsors": 1,
     "bluesky": 232,
     "x": 0,
@@ -10,9 +10,9 @@
     "soundcloud": 1097
   },
   "whatpulse": {
-    "keys": 7048264,
-    "clicks": 5136116,
-    "download": "103.92TB",
-    "upload": "95.88TB"
+    "keys": 7056709,
+    "clicks": 5140028,
+    "download": "103.94TB",
+    "upload": "95.91TB"
   }
 }
