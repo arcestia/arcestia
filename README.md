@@ -98,7 +98,6 @@
   <li>⭐ Starred <a href='https://github.com/multica-ai/andrej-karpathy-skills'><code>multica-ai/andrej-karpathy-skills</code></a></li>
   <li>ℹ️ Closed issue <a href='https://github.com/Skiddle-ID/monitoring/issues/718'>#718</a> in <a href='https://github.com/Skiddle-ID/monitoring'><code>Skiddle-ID/monitoring</code></a></li>
   <li>ℹ️ Assigned issue <a href='https://github.com/Skiddle-ID/monitoring/issues/718'>#718</a> in <a href='https://github.com/Skiddle-ID/monitoring'><code>Skiddle-ID/monitoring</code></a></li>
-  <li>ℹ️ Labeled issue <a href='https://github.com/Skiddle-ID/monitoring/issues/718'>#718</a> in <a href='https://github.com/Skiddle-ID/monitoring'><code>Skiddle-ID/monitoring</code></a></li>
 </ul>
 <!-- RECENT-ACTIVITY:END -->
   </div>
