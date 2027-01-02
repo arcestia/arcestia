@@ -8,6 +8,9 @@
 
 <p align="center"><i>You might also know me as Jeff, Skiddle, or arcestia.</i></p>
 
+<p align="center"><b>Protocol engineer</b> · Founder @ <a href="https://skiddle.id">Skiddle Labs</a> · Bangkok — building reliable infrastructure, open protocols, and AI systems.</p>
+<p align="center"><i>MSc AI &amp; ML @ Chulalongkorn · private pilot (PPL) · advisory board @ Aerialite</i></p>
+
 <p align="center">
   <a href="https://skiddle.id/listening/">
     <img src="https://skiddle.id/music.svg" alt="Teal.fm Now Playing">
@@ -68,13 +71,15 @@
   <h3>🎨 Frontend & Design</h3>
   <p>    <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />    <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />    <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" />    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" />    <img alt="Svelte" src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />    <img alt="Astro" src="https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white" />  </p>
   <h3>☁️ Cloud & DevOps</h3>
-  <p>    <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />    <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />    <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />    <img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />    <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />    <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />    <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />  </p>
+  <p>    <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />    <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />    <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />    <img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />    <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />    <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />    <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />    <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />  </p>
   <h3>🏠 Homelab & Networking</h3>
   <p>    <img alt="Unraid" src="https://img.shields.io/badge/Unraid-E25222?style=for-the-badge&logo=unraid&logoColor=white" />    <img alt="Home Assistant" src="https://img.shields.io/badge/Home_Assistant-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white" />    <img alt="AdGuard Home" src="https://img.shields.io/badge/AdGuard_Home-5BBE5A?style=for-the-badge&logo=adguard&logoColor=white" />    <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />  </p>
   <h3>📊 Data & Observability</h3>
   <p>    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />    <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />    <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />    <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />  </p>
   <h3>🧠 AI & Machine Learning</h3>
-  <p>    <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />    <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />    <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />  </p>
+  <p>    <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />    <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />    <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />    <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />    <img alt="vLLM" src="https://img.shields.io/badge/vLLM-1F6FEB?style=for-the-badge&logo=vllm&logoColor=white" />    <img alt="MLX" src="https://img.shields.io/badge/MLX-000000?style=for-the-badge&logo=&logoColor=white" />  </p>
+  <h3>🧰 Editors & Terminal</h3>
+  <p>    <img alt="Zed" src="https://img.shields.io/badge/Zed-084CCF?style=for-the-badge&logo=&logoColor=white" />    <img alt="Neovim" src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" />    <img alt="Ghostty" src="https://img.shields.io/badge/Ghostty-000000?style=for-the-badge&logo=ghostty&logoColor=white" />  </p>
   <!-- TOOLS:END -->
 </details>
 
@@ -129,7 +134,7 @@
 </details>
 
 ## 🤝 Let’s Collaborate
-I’m open to collaborations around infrastructure tooling, resilient backend systems, and open internet projects.
+I’m open to collaborations around infrastructure tooling, AI infrastructure & gateways, resilient backend systems, and open internet projects.
 
 <p align="center">
   <i>© <a href="https://skiddle.id">Skiddle ID</a> 2027</i><br>
