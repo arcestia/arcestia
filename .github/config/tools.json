@@ -1,18 +1,23 @@
 {
   "categories": [
     {
-      "name": "Programming & Backend",
-      "icon": "👨‍💻",
+      "name": "Languages",
+      "icon": "💻",
       "tools": [
+        {
+          "name": "Go",
+          "color": "00ADD8",
+          "logo": "go"
+        },
         {
           "name": "TypeScript",
           "color": "3178C6",
           "logo": "typescript"
         },
         {
-          "name": "Go",
-          "color": "00ADD8",
-          "logo": "go"
+          "name": "Python",
+          "color": "3776AB",
+          "logo": "python"
         },
         {
           "name": "Rust",
@@ -23,39 +28,18 @@
           "name": "Swift",
           "color": "F05138",
           "logo": "swift"
-        },
-        {
-          "name": "Python",
-          "color": "3776AB",
-          "logo": "python"
-        },
-        {
-          "name": "PHP",
-          "color": "777BB4",
-          "logo": "php"
         }
       ]
     },
     {
-      "name": "Frameworks",
-      "icon": "🏗️",
+      "name": "Stack",
+      "icon": "🧱",
       "tools": [
         {
           "name": "Fiber",
           "color": "00ADD8",
           "logo": "gofiber"
         },
-        {
-          "name": "Laravel",
-          "color": "FF2D20",
-          "logo": "laravel"
-        }
-      ]
-    },
-    {
-      "name": "Frontend & Design",
-      "icon": "🎨",
-      "tools": [
         {
           "name": "React",
           "color": "61DAFB",
@@ -68,56 +52,21 @@
           "logo": "next.js"
         },
         {
-          "name": "Vue.js",
-          "color": "4FC08D",
-          "logo": "vue.js"
+          "name": "PostgreSQL",
+          "color": "4169E1",
+          "logo": "postgresql"
         },
         {
-          "name": "Tailwind CSS",
-          "color": "06B6D4",
-          "logo": "tailwind-css"
-        },
-        {
-          "name": "Svelte",
-          "color": "FF3E00",
-          "logo": "svelte"
-        },
-        {
-          "name": "Astro",
-          "color": "FF5D01",
-          "logo": "astro"
+          "name": "Redis",
+          "color": "DC382D",
+          "logo": "redis"
         }
       ]
     },
     {
-      "name": "Cloud & DevOps",
-      "icon": "☁️",
+      "name": "Infrastructure",
+      "icon": "🏗️",
       "tools": [
-        {
-          "name": "AWS",
-          "color": "232F3E",
-          "logo": "amazon-aws"
-        },
-        {
-          "name": "Vercel",
-          "color": "000000",
-          "logo": "vercel"
-        },
-        {
-          "name": "DigitalOcean",
-          "color": "0080FF",
-          "logo": "digitalocean"
-        },
-        {
-          "name": "Terraform",
-          "color": "7B42BC",
-          "logo": "terraform"
-        },
-        {
-          "name": "Ansible",
-          "color": "EE0000",
-          "logo": "ansible"
-        },
         {
           "name": "Docker",
           "color": "2496ED",
@@ -129,6 +78,16 @@
           "logo": "kubernetes"
         },
         {
+          "name": "Proxmox",
+          "color": "E57000",
+          "logo": "proxmox"
+        },
+        {
+          "name": "Terraform",
+          "color": "7B42BC",
+          "logo": "terraform"
+        },
+        {
           "name": "Cloudflare",
           "color": "F38020",
           "logo": "cloudflare"
@@ -136,75 +95,13 @@
       ]
     },
     {
-      "name": "Homelab & Networking",
-      "icon": "🏠",
-      "tools": [
-        {
-          "name": "Unraid",
-          "color": "E25222",
-          "logo": "unraid"
-        },
-        {
-          "name": "Home Assistant",
-          "color": "41BDF5",
-          "logo": "home-assistant"
-        },
-        {
-          "name": "AdGuard Home",
-          "color": "5BBE5A",
-          "logo": "adguard"
-        },
-        {
-          "name": "Proxmox",
-          "color": "E57000",
-          "logo": "proxmox"
-        }
-      ]
-    },
-    {
-      "name": "Data & Observability",
-      "icon": "📊",
-      "tools": [
-        {
-          "name": "PostgreSQL",
-          "color": "4169E1",
-          "logo": "postgresql"
-        },
-        {
-          "name": "Redis",
-          "color": "DC382D",
-          "logo": "redis"
-        },
-        {
-          "name": "Prometheus",
-          "color": "E6522C",
-          "logo": "prometheus"
-        },
-        {
-          "name": "Grafana",
-          "color": "F46800",
-          "logo": "grafana"
-        }
-      ]
-    },
-    {
-      "name": "AI & Machine Learning",
+      "name": "AI & ML",
       "icon": "🧠",
       "tools": [
         {
           "name": "PyTorch",
           "color": "EE4C2C",
           "logo": "pytorch"
-        },
-        {
-          "name": "TensorFlow",
-          "color": "FF6F00",
-          "logo": "tensorflow"
-        },
-        {
-          "name": "Keras",
-          "color": "D00000",
-          "logo": "keras"
         },
         {
           "name": "Hugging Face",
