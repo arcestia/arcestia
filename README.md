@@ -28,6 +28,7 @@
 </div>
 
 ## 🔄 Currently Shipping
+- 🚀 **AI Gateway Service** — Building an OpenRouter-style AI gateway: webapp + API, multiple upstreams behind a curated model catalogue.
 - 🚀 **Specter** — Building a resilient domain monitoring & observability platform focused on reliability and actionable alerts.
 - 🧠 **Axon** — Refactoring my AI chess engine for better heuristic evaluation and engine optimization.
 - 🏠 **Homelab** — Tuning my multi-node Proxmox cluster, distributed storage, and observability stack.
@@ -94,16 +95,16 @@
     <h3>🔄 Recent Activity</h3>
     <!-- RECENT-ACTIVITY:START -->
 <ul>
+  <li>🔀 Merged PR <a href='https://github.com/Skiddle-ID/skiddle.id/pull/242'>#242</a> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
   <li>🏗️ Created branch <code>feat/agent-native</code> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
-  <li>🔀 Opened PR <a href='None'>#242</a> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
+  <li>🔀 Opened PR <a href='https://github.com/Skiddle-ID/skiddle.id/pull/242'>#242</a> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
   <li>🏗️ Created branch <code>fix/post-html-lang</code> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
   <li>⭐ Starred <a href='https://github.com/odysseus-dev/odysseus'><code>odysseus-dev/odysseus</code></a></li>
   <li>🏗️ Created branch <code>test/card-preview-tests</code> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
   <li>🏗️ Created branch <code>docs/parity-test-removed</code> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
   <li>🏗️ Created branch <code>docs/roadmap-stale-pointers</code> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
   <li>🏗️ Created branch <code>docs/metar-card-docs-test</code> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
-  <li>🔀 Merged PR <a href='None'>#241</a> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
-  <li>🔀 Opened PR <a href='None'>#241</a> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
+  <li>🔀 Merged PR <a href='https://github.com/Skiddle-ID/skiddle.id/pull/241'>#241</a> in <a href='https://github.com/Skiddle-ID/skiddle.id'><code>Skiddle-ID/skiddle.id</code></a></li>
 </ul>
 <!-- RECENT-ACTIVITY:END -->
   </div>
@@ -131,6 +132,6 @@
 I’m open to collaborations around infrastructure tooling, resilient backend systems, and open internet projects.
 
 <p align="center">
-  <i>© <a href="https://skiddle.id">Skiddle ID</a> 2026</i><br>
+  <i>© <a href="https://skiddle.id">Skiddle ID</a> 2027</i><br>
   <i>Licensed under <a href="https://gist.github.com/arcestia/dc2bef037daf25773cb972b69d22be09">MIT</a></i>
 </p>

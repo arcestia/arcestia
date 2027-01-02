@@ -45,13 +45,17 @@ def format_event(event):
     elif event_type == "PullRequestEvent":
         action = payload.get("action")
         number = payload.get("number")
-        pr_url = payload.get("pull_request", {}).get("html_url")
+        pr_url = payload.get("pull_request", {}).get("html_url") or (
+            f"{repo_url}/pull/{number}" if number else repo_url
+        )
         return f"🔀 {action.capitalize()} PR <a href='{pr_url}'>#{number}</a> in <a href='{repo_url}'><code>{repo_name}</code></a>"
 
     elif event_type == "IssuesEvent":
         action = payload.get("action")
-        number = payload.get("issue", {}).get("number")
-        issue_url = payload.get("issue", {}).get("html_url")
+        number = payload.get("issue", {}).get("number") or payload.get("number")
+        issue_url = payload.get("issue", {}).get("html_url") or (
+            f"{repo_url}/issues/{number}" if number else repo_url
+        )
         return f"ℹ️ {action.capitalize()} issue <a href='{issue_url}'>#{number}</a> in <a href='{repo_url}'><code>{repo_name}</code></a>"
 
     elif event_type == "CreateEvent":
