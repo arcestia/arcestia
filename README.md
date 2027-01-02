@@ -32,7 +32,7 @@
 
 You might also know me as **Jeff**, **Skiddle**, or **arcestia**. I'm a protocol engineer and the founder of [Skiddle Labs](https://skiddle.id) in Bangkok — building reliable infrastructure (pipelines, automation, self-hosting) and, lately, AI infrastructure: gateways, local inference, and agent tooling.
 
-<sub>Also: MSc AI &amp; ML @ Chulalongkorn · private pilot (PPL) · advisory board @ <a href="https://skiddle.id">Aerialite</a></sub>
+<sub>Also: MSc AI &amp; ML @ Chulalongkorn · private pilot (PPL) · founder, Ascendio Foundation (digital rights &amp; internet archiving) · advisory board @ <a href="https://skiddle.id">Aerialite</a></sub>
 
 ## 🚀 Currently Shipping
 
@@ -97,12 +97,6 @@ You might also know me as **Jeff**, **Skiddle**, or **arcestia**. I'm a protocol
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/arcestia/arcestia/master/profile-summary-card-output/default/0-profile-details.svg" alt="GitHub stats" width="100%" />
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/arcestia/arcestia/master/profile-summary-card-output/default/1-repos-per-language.svg" alt="Repos per language" width="49%" />
-  <img src="https://raw.githubusercontent.com/arcestia/arcestia/master/profile-summary-card-output/default/2-most-commit-language.svg" alt="Most commit language" width="49%" />
-  <br/>
-  <img src="https://raw.githubusercontent.com/arcestia/arcestia/master/profile-summary-card-output/default/3-stats.svg" alt="More stats" width="49%" />
-  <img src="https://raw.githubusercontent.com/arcestia/arcestia/master/profile-summary-card-output/default/4-productive-time.svg" alt="Productive time" width="49%" />
 
   <h3>🔄 Recent Activity</h3>
   <!-- RECENT-ACTIVITY:START -->
@@ -123,28 +117,11 @@ You might also know me as **Jeff**, **Skiddle**, or **arcestia**. I'm a protocol
 
 </details>
 
-<details>
-<summary><h2>🌍 Initiatives & Impact</h2></summary>
-<br/>
-
-| | Initiative | Role |
-|:---:|---|---|
-| 🏛️ | **Ascendio Foundation** | Founder — digital rights and open-source initiatives |
-| 💾 | **Internet archiving** | Contributor to global internet preservation efforts |
-| ⚖️ | **Digital rights advocacy** | Public education and awareness support |
-| 🛡️ | **Aerialite** | Co-founder; now advisory board — security & privacy |
-
-</details>
-
-<details>
-<summary><h2>📝 Latest Articles</h2></summary>
-<br/>
+## 📝 Latest Articles
 
 <ul>
 <!-- BLOG-POST-LIST:START --><li><a href="https://skiddle.id/posts/lab-notes-4/">Lab Notes #4: v4.1 Turns My Repo into a CMS</a></li><li><a href="https://skiddle.id/posts/lab-notes-3/">Lab Notes #3: My Agents Work While I Sleep</a></li><li><a href="https://skiddle.id/posts/lab-notes-2/">Lab Notes #2: The Whole Site Lives in My Repo Now</a></li><li><a href="https://skiddle.id/posts/lab-notes-1/">Lab Notes #1: Where Am I in This Series?</a></li><li><a href="https://skiddle.id/posts/never-quite-done/">Never Quite Done</a></li><!-- BLOG-POST-LIST:END -->
 </ul>
-
-</details>
 
 ## 🤝 Let's Collaborate
 
