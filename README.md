@@ -33,14 +33,13 @@
 ## 🔄 Currently Shipping
 - 🚀 **AI Gateway Service** — Building an OpenRouter-style AI gateway: webapp + API, multiple upstreams behind a curated model catalogue.
 - 🚀 **Specter** — Building a resilient domain monitoring & observability platform focused on reliability and actionable alerts.
-- 🧠 **Axon** — Refactoring my AI chess engine for better heuristic evaluation and engine optimization.
 - 🏠 **Homelab** — Tuning my multi-node Proxmox cluster, distributed storage, and observability stack.
 
 ## 💻 Featured Work
 - **Specter** `Go` `Fiber` `PostgreSQL` `React`
   - *Advanced observability platform for domain health and monitoring. Currently closed-source; will be open-sourced once essential features are stabilized.*
 - **Axon** `Go` `Assembly` `C++` `PyTorch` `TensorFlow`
-  - *Advanced [chess engine](https://github.com/Skiddle-Labs/axon-engine) playground for ML experiments and engine optimization.*
+  - *Advanced [chess engine](https://github.com/Skiddle-Labs/axon-engine) playground for ML experiments and engine optimization. Discontinued in 2027.*
 - **Infrastructure & Homelab** `Proxmox` `Docker` `Ansible` `Terraform`
   - *High-availability environment for self-hosting, storage, and distributed services.*
 - **Paper Pulse** `Collaboration` `Creative`
